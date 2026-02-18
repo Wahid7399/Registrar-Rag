@@ -1,0 +1,6 @@
+
+{
+  "name": "Registrar RAG Studio",
+  "description": "A sophisticated Retrieval-Augmented Generation (RAG) platform that allows users to upload documents and query them using Gemini's advanced reasoning capabilities.",
+  "requestFramePermissions": []
+}
